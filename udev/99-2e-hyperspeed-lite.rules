@@ -1,0 +1,5 @@
+# 2E GAMING HYPER SPEED MOUSE LITE (SinoWealth SH68F89 / PMW3325)
+# Підтримка обох ревізій: PID 0x0029 (V127) та PID 0x1007 (M201)
+KERNEL=="hidraw*", ATTRS{idVendor}=="258a", ATTRS{idProduct}=="0029", MODE="0660", TAG+="uaccess"
+KERNEL=="hidraw*", ATTRS{idVendor}=="258a", ATTRS{idProduct}=="1007", MODE="0660", TAG+="uaccess"
+KERNEL=="hidraw*", ATTRS{idVendor}=="258a", ATTRS{idProduct}=="0028", MODE="0660", TAG+="uaccess"

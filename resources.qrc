@@ -1,0 +1,7 @@
+<RCC>
+    <qresource prefix="/">
+        <file>assets/app_icon.png</file>
+        <file>assets/logo_2e.png</file>
+        <file>assets/mouse.png</file>
+    </qresource>
+</RCC>
